@@ -1,0 +1,40 @@
+=== Task 1: Number Guessing Game ===
+===== NUMBER GUESSING GAME =====
+I picked a number between 1 and 100.
+You have 5 attempts to guess it.
+Enter your guess: Too low! The number is bigger than 40.
+Enter your guess: Too high! The number is smaller than 60.
+Enter your guess: Too high! The number is smaller than 75.
+Enter your guess: Too high! The number is smaller than 87.
+Enter your guess: Too high! The number is smaller than 93.
+Game over. The number was 44.
+
+=== Task 2: Number Pattern Printer ===
+--- 1. Number pyramid (5 rows) ---
+        1 
+      2 3 
+    4 5 6 
+  7 8 9 10 
+11 12 13 14 15 
+--- 2. Inverted number pyramid (5 rows) ---
+1 2 3 4 5 
+  6 7 8 9 
+    10 11 12 
+      13 14 
+        15 
+--- 3. Floyd's triangle (5 rows) ---
+1 
+2 3 
+4 5 6 
+7 8 9 10 
+11 12 13 14 15 
+--- 4. Star diamond (5 rows) ---
+    *
+   ***
+  *****
+ *******
+*********
+ *******
+  *****
+   ***
+    *

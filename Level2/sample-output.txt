@@ -1,0 +1,78 @@
+=== Task 3: Task Manager (CRUD) ===
+
+===== TASK MANAGER =====
+1. Create a new task
+2. View all tasks
+3. Update a task
+4. Delete a task
+5. Exit
+Enter your choice: 
+Enter the task title: Enter the task description: Task added with ID 1.
+
+===== TASK MANAGER =====
+1. Create a new task
+2. View all tasks
+3. Update a task
+4. Delete a task
+5. Exit
+Enter your choice: 
+Enter the task title: Enter the task description: Task added with ID 2.
+
+===== TASK MANAGER =====
+1. Create a new task
+2. View all tasks
+3. Update a task
+4. Delete a task
+5. Exit
+Enter your choice: 
+--- Task List ---
+1. Finish Level 1 tasks [Pending]
+   Guessing game and patterns are done
+2. Complete Level 2 tasks [Pending]
+   Temperature converter and CRUD app
+Total tasks: 2
+
+===== TASK MANAGER =====
+1. Create a new task
+2. View all tasks
+3. Update a task
+4. Delete a task
+5. Exit
+Enter your choice: 
+--- Task List ---
+1. Finish Level 1 tasks [Pending]
+   Guessing game and patterns are done
+2. Complete Level 2 tasks [Pending]
+   Temperature converter and CRUD app
+Total tasks: 2
+
+===== TASK MANAGER =====
+1. Create a new task
+2. View all tasks
+3. Update a task
+4. Delete a task
+5. Exit
+Enter your choice: Closing the task manager.
+
+=== Task 4: Temperature Converter ===
+===== TEMPERATURE CONVERTER =====
+Enter the temperature value: 1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Choose the conversion direction (1 or 2): 25.0 C = 77.0 F
+
+Common reference points:
+0 C = 32.0 F
+100 C = 212.0 F
+32 F = 0.0 C
+212 F = 100.0 C
+
+===== TEMPERATURE CONVERTER =====
+Enter the temperature value: 1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Choose the conversion direction (1 or 2): 98.6 F = 37.0 C
+
+Common reference points:
+0 C = 32.0 F
+100 C = 212.0 F
+32 F = 0.0 C
+212 F = 100.0 C
